@@ -2,7 +2,7 @@
   "bib_key": "program",
   "web_url": "https://cosmochrony.org/science/cosmochrony_graph",
   "main_tex": "tex/program.tex",
-  "notes": "Version 2.75 records white paper 3.27, which bounds its statements about the recovery of general relativity by the conditions of its Sections 7.3, 7.4 and 8.6 (lot S13): Section 13.1 no longer states that general relativity is recovered, the weak-field Poisson relation being postulated and matched and the Einstein sector conditional on matched coefficients and a supplied Riemannian metric, with the Lorentzian continuation open; the light-deflection calculation of Appendix C.5 is corrected, half of the factor 4 depending on the closure g_rr = N^-2; and the gravitational-wave tensor sector is stated as the posited transverse-traceless kernel of the companion paper. Only the white-paper version line changes; entry texts, graph nodes and dependency edges are unchanged.",
+  "notes": "Version 2.76 records white paper 3.28, which states in every summary of its Einstein sector the condition of its Section 8.6 (lot STAT): the stationarity of the spectral entropy functional is imposed, not derived, and its reading as an equilibrium requirement of the projection is not established; Section 13.1 also lists the sufficient conditions for an exact Schwarzschild exterior and the weak-field identification on which the leading-order coefficients rest, and luminal propagation of gravitational waves is stated to require a non-zero Einstein coefficient. Only the white-paper version line changes; entry texts, graph nodes and dependency edges are unchanged.",
   "zenodo_id": 19759956,
   "doi": "10.5281/zenodo.19759956"
 }
