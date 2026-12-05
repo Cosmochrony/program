@@ -29,7 +29,7 @@
   urlcolor=blue!60!black,
   pdftitle={The Cosmochrony Research Programme: A Structural Roadmap and Paper Inventory},
   pdfauthor={Jérôme Beau},
-  pdfsubject={Inventory and dependency graph of the Cosmochrony research programme, version 2.76},
+  pdfsubject={Inventory and dependency graph of the Cosmochrony research programme, version 2.77},
   pdfkeywords={Cosmochrony, projective non-injectivity, spectral admissibility, emergent geometry,
     gauge--gravity stratification, paper inventory, dependency graph}
 }
@@ -63,7 +63,7 @@ A Structural Roadmap and Paper Inventory}
 \small Independent Researcher\\
 \small \texttt{jerome.beau@cosmochrony.org}}
 
-\date{2026\\[2pt]\small Version 2.76}
+\date{2026\\[2pt]\small Version 2.77}
 
 \begin{document}
 
@@ -730,13 +730,20 @@ A Structural Roadmap and Paper Inventory}
     states that no colour-group identification is used and that the O31 $\mathrm{SU}(3)$ derivation it
     formerly cited for context is withdrawn, so no Standard Model gauge group is derived.
 
-    \textbf{SpectralCapacity}~\cite{Beau2026a2} introduces the capacity functional $\mathcal{C}(G,S)$
-    and proves the binary-polyhedral maximality conjecture: the adjoint identity
-    $\hat{A}_{\mathrm{adj}} = 2M - I$ (where $M$ is the second-moment tensor of the axis distribution)
-    shows that icosahedral isotropy forces $\mu_{\mathrm{adj}}(2I) = -\tfrac{1}{3}$,
-    while axis-plane confinement forces $\mu_{\mathrm{adj}}(\mathrm{Dic}_n) \geq 0$ for all $n \geq 3$;
-    combined with a Plancherel uniform bound, this yields a strictly increasing capacity gap
-    $\Delta(\alpha) > 0$ for all $\alpha > 0$ (\sproved).
+    \textbf{SpectralCapacity}~\cite{Beau2026a2} introduces the capacity functional $\mathcal{C}(G,S)$ and its
+    interference-penalised variants $\mathcal{C}_0$, $\mathcal{C}_\alpha$, defined through the Cayley Laplacian
+    spectrum.
+    Version~3.0 recomputes every value by explicit diagonalisation and withdraws the binary-polyhedral
+    maximality claims of versions~1.0--2.1: at valence $6$, $Q_8$, $D_4$ and $\mathbb{Z}_8$ share one spectrum
+    and $\mathrm{Dic}_3$ exceeds $Q_8$; $\mathcal{C}_\alpha$ is unbounded over cyclic groups at fixed valence,
+    which refutes the global maximality conjecture; at valence $24$, $A_5$ exceeds $2I$ in normalised capacity
+    for $\alpha \geq 0.25$; and the maximality proposition for neutral generating sets is false, binary dihedral
+    groups exceeding $2I$ (\sproved; the valence-$6$, valence-$24$ and neutral-set comparisons by exact
+    finite computation).
+    What holds is a central-lift decomposition: a degree-two central extension has the capacity of its quotient,
+    with the image multiset, plus a strictly positive odd-sector surplus, $4\sqrt3$ for $2O$ over $S_4$ and
+    $24e^{-6\alpha}/\sqrt{18} + 36/\sqrt{28}$ for $2I$ over $A_5$ (\sproved).
+    Spectral capacity does not select binary polyhedral groups.
 
     \textbf{SpectralGramRigidity}~\cite{Beau2026a3} shows that the geometry of neutral
     generating sets on $\SU(2)$ is fully encoded in pairwise character values
@@ -3224,8 +3231,8 @@ A Structural Roadmap and Paper Inventory}
       $A^{\max}_n = c_{\mathrm{BI}}/\sqrt{\lambda_n}$; first tractable instance &
       \sproved \\[3pt]
       SpCap & Spectral capacity & \cite{Beau2026a2} &
-      Capacity functional $\mathcal{C}(G,S)$; binary-polyhedral maximality proved via
-      adjoint identity $\hat{A}_{\mathrm{adj}} = 2M - I$ and icosahedral isotropy &
+      Capacity functional $\mathcal{C}(G,S)$; central-lift surplus ($2O/S_4$, $2I/A_5$);
+      binary-polyhedral maximality refuted (unbounded at fixed valence) &
       \sproved \\[3pt]
       SpGram & Gram rigidity & \cite{Beau2026a3} &
       Neutral-generator geometry from $G_{st} = -\tfrac{1}{2}\chi_\rho(st)$ &
@@ -4244,9 +4251,10 @@ A Structural Roadmap and Paper Inventory}
   The \(S_3\) countermodel proves that the extracted inputs do not force centrality or a
   Heisenberg/Weil carrier.
   The carrier remains a supplied realisation for the downstream mathematical programme.
-  The binary-polyhedral maximality conjecture (SpectralCapacity~\cite{Beau2026a2}) is proved:
-  $2I$ uniquely maximises $\mathcal{C}_\alpha(G,S)$ for all $\alpha > 0$ among finite $\SU(2)$ subgroups
-  with neutral generating sets, closing the precursor programme for the O-series.
+  The binary-polyhedral maximality conjecture of SpectralCapacity~\cite{Beau2026a2} is refuted
+  (version~3.0): spectral capacity is unbounded at fixed valence and does not select $2I$ among finite
+  $\SU(2)$ subgroups with neutral generating sets, so it does not close the precursor programme for the
+  O-series.
   Branch~II (O-series) has measured the pair exponent on the supplied conjugate-pair sector
   through $q=601$~(O24, O25), the Born--Infeld fibre identification remaining open~(O18).
   SGN proves that the subsequent conversion to $\beta^*$ is not derivable natively on the
