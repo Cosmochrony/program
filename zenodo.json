@@ -2,7 +2,7 @@
   "bib_key": "program",
   "web_url": "https://cosmochrony.org/science/cosmochrony_graph",
   "main_tex": "tex/program.tex",
-  "notes": "Version 2.77 records SpectralCapacity 3.0, which withdraws the binary-polyhedral maximality claims of its earlier versions: capacity is a property of the pair (G, S), it is unbounded over cyclic groups at every even valence, and at d = 24 the normalised capacity of A5 (five-cycles) exceeds that of 2I with its order-10 elements for alpha > 0.02542; the central-lift decomposition survives. The SpectralCapacity entry, its table row, the conclusion and the dependency-graph node are updated accordingly, and the white-paper version line names 3.29.",
+  "notes": "Version 2.78 records SpectralAdmissibility 2.1: Q8 ⊂ 2I ⊂ SU(2) holds in SU(2), the LPS Cayley graphs form a separate family with the (p+1)-regular tree as local limit, Delta(27) and Sigma(168) are not nested, and the LPS ratios are SU(2) averages with no Ramanujan bound or limit claimed.",
   "zenodo_id": 19759956,
   "doi": "10.5281/zenodo.19759956"
 }
