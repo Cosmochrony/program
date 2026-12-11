@@ -1,5 +1,7 @@
 # The Cosmochrony Research Programme — Roadmap and Paper Inventory
 
+Version 2.79 records Q6b 2.2 and Q14 3.4. The Q14 entry distinguishes the algebra on the supplied doublet and its representation from the continuum hypotheses needed for the admissible interpretation. Q6b and Q14 inventory versions and the Q6a bibliography note (2.7) are synchronized. Dependency edges are unchanged.
+
 Version 2.78 records SpectralAdmissibility 2.1: $Q_8\subset 2I\subset\mathrm{SU}(2)$ holds in $\mathrm{SU}(2)$, the LPS Cayley graphs form a separate family with the $(p+1)$-regular tree as local limit, $\Delta(27)$ and $\Sigma(168)$ are not nested, and the LPS ratios are $\mathrm{SU}(2)$ averages with no Ramanujan bound or limit claimed.
 
 Version 2.77 records SpectralCapacity 3.0, which withdraws the binary-polyhedral maximality claims of its earlier versions: capacity is a property of the pair $(G,S)$, it is unbounded over cyclic groups at every even valence, and at $d=24$ the normalised capacity of $A_5$ (five-cycles) exceeds that of $2I$ with its order-10 elements for $\alpha>\alpha^\ast\approx 0.02542$; the central-lift decomposition survives. The SpectralCapacity entry, its table row, the conclusion and the dependency-graph node are updated accordingly, and the white-paper version line names 3.29.
