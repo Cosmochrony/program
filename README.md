@@ -1,5 +1,8 @@
 # The Cosmochrony Research Programme — Roadmap and Paper Inventory
 
+Version 2.80 records SpectralAdmissibility 2.2 (non-scalar Delta(27) blocks, corrected 2I labels and Step 6), SpectralRelaxation 2.3 (printed probability density and support endpoint corrections), and O32 2.1 (current-result presentation without version narration). The Delta(27) conjugate blocks are isospectral but have no scalar Laplacian level 6; the Sigma(168) scalar hierarchy is unchanged. No dependency edge changes.
+
+
 Version 2.79 records Q6b 2.2 and Q14 3.4. The Q14 entry distinguishes the algebra on the supplied doublet and its representation from the continuum hypotheses needed for the admissible interpretation. Q6b and Q14 inventory versions and the Q6a bibliography note (2.7) are synchronized. Dependency edges are unchanged.
 
 Version 2.78 records SpectralAdmissibility 2.1: $Q_8\subset 2I\subset\mathrm{SU}(2)$ holds in $\mathrm{SU}(2)$, the LPS Cayley graphs form a separate family with the $(p+1)$-regular tree as local limit, $\Delta(27)$ and $\Sigma(168)$ are not nested, and the LPS ratios are $\mathrm{SU}(2)$ averages with no Ramanujan bound or limit claimed.
