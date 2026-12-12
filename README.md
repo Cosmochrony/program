@@ -1,5 +1,8 @@
 # The Cosmochrony Research Programme — Roadmap and Paper Inventory
 
+Version 2.81 records TopologicalInvariants 1.4, Superconductivity 1.1, white paper 3.30 and GS-Note 2.7. Internal winding and defined rate asymmetry are distinguished from physical charge, Lorentz chirality and C/P/CP actions. The scalar-gradient electrodynamics argument is withdrawn. SI superconductivity distinguishes volume density n_s from layer energy stiffness Upsilon and uses the corrected London coefficient and renormalized BKT criterion, without fitting thickness or recalibrating predictions.
+
+
 Version 2.80 records SpectralAdmissibility 2.2 (non-scalar Delta(27) blocks, corrected 2I labels and Step 6), SpectralRelaxation 2.3 (printed probability density and support endpoint corrections), and O32 2.1 (current-result presentation without version narration). The Delta(27) conjugate blocks are isospectral but have no scalar Laplacian level 6; the Sigma(168) scalar hierarchy is unchanged. No dependency edge changes.
 
 
