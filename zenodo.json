@@ -2,7 +2,7 @@
   "bib_key": "program",
   "web_url": "https://cosmochrony.org/science/cosmochrony_graph",
   "main_tex": "tex/program.tex",
-  "notes": "Version 2.81 records TopologicalInvariants 1.4, Superconductivity 1.1, white paper 3.30 and GS-Note 2.7. Internal winding and defined rate asymmetry are distinguished from physical charge, Lorentz chirality and C/P/CP actions. The scalar-gradient electrodynamics argument is withdrawn. SI superconductivity distinguishes volume density n_s from layer energy stiffness Upsilon and uses the corrected London coefficient and renormalized BKT criterion, without fitting thickness or recalibrating predictions.",
+  "notes": "Version 2.82 records lot C10+C12: white paper 3.31, Foundation 2.8, O14 1.3, SpectralCapacity 3.1, QS-Note 2.4, PRS 3.2, Precision 1.1, O4 2.1, O5 2.2, O20 1.19, LC-Synthesis 2.5, LC-O1 1.4, LC-O2 1.6 and LC-O3 1.2. The capacity axiom [A-cap] of the Born-Infeld paper is a per-node rate bound: results it does not supply are no longer attributed to it, and the per-mode envelope c_BI/sqrt(lambda_n) is recorded as a hypothesis conditional on a second-order sector. O20 uses a rank-dependent threshold profile. The white paper's cosmological budget is recorded as labelled hypotheses, with its H(z) prediction withdrawn, and its mass/charge budget equation as withdrawn. The quadratic LC budget is postulated in LorentzCapacity, motivated by [A-cap] but not derived from it; in LC-O2 it is additive in the absolute mobility R beta, not in the normalised mobility beta, and the arbitration reading is an interpretation. The graph texts are updated accordingly.",
   "zenodo_id": 19759956,
   "doi": "10.5281/zenodo.19759956"
 }
