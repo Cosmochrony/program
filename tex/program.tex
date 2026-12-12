@@ -29,7 +29,7 @@
   urlcolor=blue!60!black,
   pdftitle={The Cosmochrony Research Programme: A Structural Roadmap and Paper Inventory},
   pdfauthor={Jérôme Beau},
-  pdfsubject={Inventory and dependency graph of the Cosmochrony research programme, version 2.81},
+  pdfsubject={Inventory and dependency graph of the Cosmochrony research programme, version 2.82},
   pdfkeywords={Cosmochrony, projective non-injectivity, spectral admissibility, emergent geometry,
     gauge--gravity stratification, paper inventory, dependency graph}
 }
@@ -63,7 +63,7 @@ A Structural Roadmap and Paper Inventory}
 \small Independent Researcher\\
 \small \texttt{jerome.beau@cosmochrony.org}}
 
-\date{2026\\[2pt]\small Version 2.81}
+\date{2026\\[2pt]\small Version 2.82}
 
 \begin{document}
 
@@ -247,7 +247,7 @@ A Structural Roadmap and Paper Inventory}
   \subsection{The White Paper}
 
     The white paper~\cite{Cosmochrony} (``Cosmochrony: A Non-Injective Projection Theory of Emergent
-  Physics,'' v3.30) is the programme's primary overview document.
+  Physics,'' v3.31) is the programme's primary overview document.
     It introduces the substrate field~$\chi$, the non-injective projection~$\Pi$, the BI saturation
     constraint, the relaxation mechanism, and the qualitative derivation of spacetime and quantum structure.
     The spectral entropy functional $S_\Pi[g] = \tfrac{1}{2}\log\det' A_g$ appears here; on a supplied metric
@@ -260,6 +260,12 @@ A Structural Roadmap and Paper Inventory}
     force a trivial structure group, connection curvature and holonomy.
     It does not exclude an effective base metric, gravity or diffeomorphism covariance under injectivity.
     Version~3.25 aligns the remaining conceptual claims with their sources.
+    Version~3.31 states the cosmological capacity budget of its Appendix~C.3 as two separate hypotheses, a saturated
+    quadratic rate budget and a mean-field averaging closure, in its stated convention ($c = 1$, $\chi$ a length);
+    no $H(z)$ profile, $\Delta H/H$ interval or coincidence resolution is derived, and $\Omega_\chi$ values are
+    illustrative.
+    It withdraws the combined mass--charge budget equation, rests its non-relativistic Hamiltonian on a supplied gap,
+    and states the per-mode amplitude bound and the operator--metric correspondence as hypotheses (\scond).
     The commutator argument for a non-trivial kernel of~$\Pi$ is withdrawn, the fibre coming from axiom A2 for
     non-injective steps; the initial transition and the necessity of vacuum fluctuations are not established.
     Only descriptive redundancy is co-extensive with non-injectivity; gauge structure requires non-injectivity
@@ -409,7 +415,7 @@ A Structural Roadmap and Paper Inventory}
   \subsection{Foundation: Admissible Non-Injective Transitions as the Primitive}
     \label{sec:foundation}
 
-    The Foundation paper~\cite{Beau2026m} (v2.7) states the axiomatic basis of the programme.
+    The Foundation paper~\cite{Beau2026m} (v2.8) states the axiomatic basis of the programme.
     On what the four axioms~A1--A4 yield or state, it records:
     (i) immediate information loss along non-injective transitions (A1+A2, Proposition~4.1), with
     temporal order conditional on [H-acyc] (Theorem~4.4);
@@ -438,6 +444,8 @@ A Structural Roadmap and Paper Inventory}
     Foundation cites ENI Corollary~6 with its own premises on each projection, which A1--A4 do not supply, and
     conditions the effective metric read from the principal symbol on [H-L] and the open lifting hypothesis
     [H-lift] of Q5b.
+    The per-mode amplitude condition used by O22 is a hypothesis, not a consequence of the capacity axiom [A-cap]
+    of BornInfeld~\cite{Beau2026c}, and no effective Lagrangian is selected.
     The paper also describes the threefold role of~$\Pi_n$ (Remark~3.1):
     admissibility filter, generator of temporal order conditionally on [H-acyc], and revelation
     operator, the last an interpretive reading; these roles do not by themselves select the carrier group.
@@ -907,8 +915,11 @@ A Structural Roadmap and Paper Inventory}
     withdrawn and the former Proposition~7.2 is Open Problem~7.2.
 
     \textbf{O20}~\cite{Beau2026a24}: Conditional threshold-crossing template.
-    Given a constant threshold and an exact decreasing power law, crossing within a fixed
-    cascade window is algebraically equivalent to an exponent interval.  The map from rank
+    The threshold $\sigma_{\mathrm{BI}}(n)$ is rank-dependent, inherited from a per-mode amplitude envelope that is
+    conditional on [A-cap] and a second-order oscillatory sector.
+    Given an exact decreasing power law and a continuous non-decreasing threshold profile, crossing within a fixed
+    cascade window is algebraically equivalent to an exponent interval with endpoints set by the profile at the
+    window ends; without monotonicity those endpoint conditions are only sufficient.  The map from rank
     increments to a fibre amplitude, the inherited Born--Infeld envelope, and the threshold
     itself are open; the numerical interval $[7.4,10.6]$ is not derived (\scond{} on the monotone-amplitude and
     capacity-bound hypotheses).
@@ -2295,7 +2306,8 @@ A Structural Roadmap and Paper Inventory}
     The Lorentz-capacity (LC) sub-programme isolates a single structural question: where does the
     Lorentz factor $\gamma$ originate, if the Lorentzian metric is to be an effective object of admissible
     non-injective projection? Its answer is conditional. The factor $\gamma$ is read as the temporal residual of a
-    bounded Born--Infeld capacity budget rather than as a kinematic postulate, and it is placed in
+    quadratic capacity budget, postulated in LorentzCapacity and motivated by, not derived from, the capacity axiom
+    [A-cap] of BornInfeld~\cite{Beau2026c}, rather than as a kinematic postulate, and it is placed in
     special-relativistic observer transformations through a supplied co-metric of the conditional form of Q11,
     $\mathrm{diag}(-A_\tau, 2\lambda, 2\lambda, 2\lambda)$, whose two coefficients are independent and fixed by no
     source (\scond{} on the hypotheses of Q11 Corollary~6.1). After a rescaling of $\tau$ that co-metric is
@@ -2314,7 +2326,7 @@ A Structural Roadmap and Paper Inventory}
     \]
     conditional at the co-metric and [H-cone] step, the arrow to $R(x)^2 = 1-\epsilon(x)$ being a declared
     postulate.
-    The synthesis paper \textbf{LC-Synthesis}~\cite{Beau2026lcsyn} (\ssynth, version~2.4) gathers the six
+    The synthesis paper \textbf{LC-Synthesis}~\cite{Beau2026lcsyn} (\ssynth, version~2.5) gathers the six
     constituent papers below into this single account; their individual contributions follow.
     It takes the projective temporal ordering of PTO~1.5 as a candidate trajectory proxy, non-decreasing only
     within a numerical tolerance, the clock factor being that of TempProj, not of PTO; for TempProj it separates
@@ -2351,7 +2363,7 @@ A Structural Roadmap and Paper Inventory}
     [H-cone]; in the window $n \le R$ the load is at most $1/2 + 1/(2q^2)$, and the light cone $B = 1$ is reached
     by the exact torus load of LCo3.
 
-    \textbf{LCII}~\cite{Beau2026lco2} (version~1.5): Extends TempProj to the non-homogeneous fibrewise regime
+    \textbf{LCII}~\cite{Beau2026lco2} (version~1.6): Extends TempProj to the non-homogeneous fibrewise regime
     (\scond{} on the postulated occupancy--lapse identification and on a supplied Lorentzian co-metric whose
     flat temporal reference $A_\tau^\infty$ is postulated, Q11 leaving $A_\tau$ free).
     Its weak-field corollary restates the general-relativistic lapse of a supplied weak-field metric in the
@@ -2368,9 +2380,10 @@ A Structural Roadmap and Paper Inventory}
     on the occupancy--lapse postulate; LCIIo1~\cite{Beau2026lco2o1}
     refutes the free-fraction identification of the capacity radius with the metric radius, which agree only at
     $\epsilon(x) = 0$, while leaving scalar closure of the bridge open.
-    Under [H-cone], the paper gives a unified capacity arbitration picture: special-relativistic time
-    dilation ($1/\gamma$) and gravitational time dilation ($R(x)$) are two independent
-    manifestations of the same BI capacity trade-off, separated in the product $R(x)/\gamma$
+    Under [H-cone], the paper reads special-relativistic time dilation ($1/\gamma$) and gravitational time
+    dilation ($R(x)$) as two factors of the same local relation, $\epsilon + (R\beta)^2 + (F^\tau)^2 = 1$, separated
+    in the product $R(x)/\gamma$; the factors are neither additive costs nor independent, and the arbitration
+    reading is an interpretation, no mechanism allocating capacity to matter being derived
     (\sstruct; open problem LC-O2-O1 remains open, see~\cite{Beau2026lco2o1}).
 
     \textbf{LCIIo1}~\cite{Beau2026lco2o1} (version~2.1): Establishes a \emph{no-go} for the scalar
@@ -2388,7 +2401,7 @@ A Structural Roadmap and Paper Inventory}
     The result is narrow: a reciprocal scalar law would close the bridge algebraically.
     LC-O2-O1 is open (\sproved, as a negative result).
 
-    \textbf{LCo1}~\cite{Beau2026lco1} (version~1.3): Reconstructs effective Lorentz transformations between
+    \textbf{LCo1}~\cite{Beau2026lco1} (version~1.4): Reconstructs effective Lorentz transformations between
     inertial observers from projective temporal ordering data.
     The unique proper orthochronous isometry of $\eta$ mapping one unit timelike splitting to another and fixing the
     transverse directions is, on each tangent space, the standard Lorentz boost, and length contraction $\ell = \ell_{0}/\gamma$ follows as a corollary (\sproved{} for
@@ -2396,7 +2409,7 @@ A Structural Roadmap and Paper Inventory}
     Their reading as the transformations fixed by the projective capacity load $\beta$ of LorCap/TempProj is
     \scond{} on a supplied co-metric of the form of Q11 Corollary~6.1, rescaled in $\tau$, and on [H-cone].
 
-    \textbf{LCo3}~\cite{Beau2026lco3} (version~1.1): Closes LC-O3, the finite-$q$ correction problem near
+    \textbf{LCo3}~\cite{Beau2026lco3} (version~1.2): Closes LC-O3, the finite-$q$ correction problem near
     the saturation boundary. Setting $R := (q-1)/2$ and $n = R+m$, the parabolic Carnot
     formula deviates from the exact torus capacity by $\Delta_{q}(n) = 4m^{2}/q^{2}$;
     the quadratic identity $B_{n}^{2} + (F_{n}^{\tau})^{2} = 1$, exact by the definition of $F_n^\tau$ under the
@@ -3183,7 +3196,8 @@ A Structural Roadmap and Paper Inventory}
       \endlastfoot
       WP & White Paper & \cite{Cosmochrony} &
       Programme overview; substrate~$\chi$; relaxation cascade; non-injectivity necessary for nontrivial
-      principal-fibre structure; base gravity and gravitational BI selection remain open &
+      principal-fibre structure; base gravity and gravitational BI selection remain open; cosmological capacity
+      budget a labelled hypothesis, no $H(z)$ prediction &
       \sstruct \\[3pt]
       ENI & Emergence \& non-injectivity & \cite{Beau2026l} &
       No-go: under its premises, $\Pi$ non-injective with $S_\Pi>0$ on non-degenerate measures (one-way);
@@ -3339,8 +3353,8 @@ A Structural Roadmap and Paper Inventory}
       of O16~\cite{Beau2026a20} forcing $r(c,q)\equiv1$ exactly on the O12/O13 exact block observable &
       \sopen\ /\ \sproved \\[3pt]
       O20 & Conditional persistence template & \cite{Beau2026a24} &
-      Threshold-crossing algebra under explicit hypotheses; no intrinsic threshold or selected
-      exponent window; the numerical endpoint corollary is withdrawn &
+      Threshold-crossing algebra for a rank-dependent threshold profile under explicit hypotheses; no intrinsic
+      threshold or selected exponent window; the numerical endpoint corollary is withdrawn &
       \scond{} on the monotone-amplitude and capacity-bound hypotheses \\[3pt]
       O21 & Local crossing diagnostic & \cite{Beau2026a25} &
       Two-point crossing formula under a fixed normalisation; it scales under amplitude
@@ -3839,8 +3853,8 @@ A Structural Roadmap and Paper Inventory}
       LCII & Fibrewise capacity lapse & \cite{Beau2026lco2} &
       Fibrewise extension to non-homogeneous regime; residual $|F^\tau(x,n)| = R(x)/\gamma$, read as a proper-time
       rate under [H-cone];
-      unified capacity arbitration: $1/\gamma$ (kinematic) and $R(x)$ (gravitational)
-      as two facets of the same BI trade-off &
+      $1/\gamma$ (kinematic) and $R(x)$ (gravitational) read as two factors of one local relation, neither
+      additive nor independent; arbitration an interpretation &
       \scond{} on the postulated occupancy--lapse identification and a supplied Lorentzian metric \\[3pt]
       LCIIo1 & No-go for the scalar free-fraction closure of the capacity--metric bridge &
       \cite{Beau2026lco2o1} &
@@ -4031,7 +4045,7 @@ A Structural Roadmap and Paper Inventory}
       \ssynth \\[3pt]
       LC\-Synthesis & The Lorentz-capacity sub-programme synthesis & \cite{Beau2026lcsyn} &
       Gathers LorCap, TempProj, LCII, LCIIo1, LCo1 and LCo3 into the single chain
-      BI budget $\to F^\tau = 1/\gamma \to g^{\mu\nu} \propto \eta^{\mu\nu}$ and [H-cone] $\to \Lambda(\beta)
+      postulated quadratic budget $\to F^\tau = 1/\gamma \to g^{\mu\nu} \propto \eta^{\mu\nu}$ and [H-cone] $\to \Lambda(\beta)
       \to R(x)^2 = 1-\epsilon(x) \to$ finite-$q$ domain, distinguishing the BI capacity sphere from the
       Lorentz group as isometry group of the effective metric; the co-metric is supplied, of the conditional form
       of Q11 with two independent coefficients, and [H-cone] is assumed.
@@ -4058,9 +4072,9 @@ A Structural Roadmap and Paper Inventory}
       O26~2.1 excludes the rank-four target for $d_\rho=2$ under its conjugate-product
       Hypothesis~4.4(a), without excluding other constructions.
 
-    \paragraph{Notation consolidation: $c_{\mathrm{BI}} \to c_{\mathrm{BI}}$.}
-      A coordinated rename of the BI saturation constant across all papers is planned and deferred
-      pending consistency with already-deposited O-series papers.
+    \paragraph{Notation consolidation for $c_{\mathrm{BI}}$.}
+      A coordinated notation for the per-node rate bound $c_{\mathrm{BI}}$ of [A-cap] across all papers is planned
+      and deferred pending consistency with already-deposited O-series papers.
 
   \subsection{Branch III (Q-Series and Applications)}
 

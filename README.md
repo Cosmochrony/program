@@ -1,5 +1,8 @@
 # The Cosmochrony Research Programme — Roadmap and Paper Inventory
 
+Version 2.82 records lot C10+C12: white paper 3.31, Foundation 2.8, O4 2.1, O5 2.2, O14 1.3, O20 1.19, SpectralCapacity 3.1, QS-Note 2.4, PRS 3.2, Precision 1.1, LC-Synthesis 2.5, LC-O1 1.4, LC-O2 1.6 and LC-O3 1.2. The Born–Infeld capacity axiom [A-cap] is a per-node rate bound: attributions of other results to it are corrected, and the per-mode amplitude envelope c_BI/sqrt(lambda_n) is a hypothesis requiring a second-order sector, not a consequence. O20 uses a rank-dependent threshold profile. The white paper's cosmological capacity budget is a labelled hypothesis (saturated quadratic budget and a separate averaging closure) with no H(z) prediction; its mass-charge budget equation is withdrawn. The LC quadratic budget is postulated, motivated by [A-cap] but not derived. No dependency edge changes.
+
+
 Version 2.81 records TopologicalInvariants 1.4, Superconductivity 1.1, white paper 3.30 and GS-Note 2.7. Internal winding and defined rate asymmetry are distinguished from physical charge, Lorentz chirality and C/P/CP actions. The scalar-gradient electrodynamics argument is withdrawn. SI superconductivity distinguishes volume density n_s from layer energy stiffness Upsilon and uses the corrected London coefficient and renormalized BKT criterion, without fitting thickness or recalibrating predictions.
 
 
