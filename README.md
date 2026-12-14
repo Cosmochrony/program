@@ -1,5 +1,7 @@
 # The Cosmochrony Research Programme — Roadmap and Paper Inventory
 
+Version 2.84 records lot C21+C22: Fermionic Matter Note 3.4, Q5a 3.4, Q5b 2.4, Q14 3.5, LorentzCapacity 1.6 and Gauge Structure Note 2.8. The Fermionic Matter Note no longer says that the bosonic stratification derives the bosonic sector of the Standard Model (it supplies a gauge–gravity architecture for a supplied compact group), and it attributes the gauge-extended functional and the $a_4$ variation to Presentation Note 8 and Q12, not Note 4. Non-commutation is stated with its hypotheses (dimension greater than one and a conjugate pair generating the acting group) in the Fermionic Matter Note, Q5a, Q5b and Q14. The published Q5a code no longer prints confirmation verdicts for [H-w] and [H-BFS'] (a status correction). Q14 aligns its abstract with its body and with Q6a. LorentzCapacity takes its quadratic normalization from the Born–Infeld budget, not the signature. The Gauge Structure Note restricts the white paper's trivial-holonomy result to the principal-bundle setting. The registry states that the square of the projected Dirac operator contains $E_\Pi$, and that the temporal projector uses only the decoupled temporal block, the signature entering only the kinematic reading. No dependency edge changes.
+
 Version 2.83 records lot C19-b: white paper 3.32. The white paper's horizon, deprojection, reprojection, Hawking-thermality and information-preservation statements are proposals, not established results; in its idealized coasting background the redshift drift vanishes identically, so no drift amplitude is predicted; its gravitational-wave amplitude scaling is a postulated benchmark; the emergence of spacetime is a proposal, with the Lorentzian causal structure only under supplied hypotheses; and its galactic forms are phenomenological MOND-type proposals (no residual gradient around $\chi_0 = ct$, no deep-MOND limit of the toy susceptibility, the relation $a_0 \sim \lambda_c/\tau_\chi^2$ withdrawn, $a_0 \sim cH$ not derived). Gravity 3.10 (lot C19-a) required no registry change. No dependency edge changes.
 
 
@@ -352,8 +354,8 @@ independent and fixed by no source; after a rescaling of τ it is proportional t
 g = 2η is a choice of units. The identification of the light-cone speed of that co-metric with the Born–Infeld
 bound per ordering step, which Q11 names as the missing coupling datum, is the named hypothesis [H-cone] of the
 LC kinematic chain. The no-go of LC-O2-O1 holds for any postulated flat-space value, the boost mathematics of
-LC-O1 is proved for η, and the temporal projector of TempProj uses only the signature and the decoupled temporal
-block. The LC entries, table rows, graph nodes and edges are aligned accordingly; the graph edge Q6b → LCIIo1 is
+LC-O1 is proved for η, and the temporal projector of TempProj uses only the decoupled temporal block, the signature
+entering only the kinematic reading. The LC entries, table rows, graph nodes and edges are aligned accordingly; the graph edge Q6b → LCIIo1 is
 replaced by Q5b → LCIIo1, and conditional edges Q11 → TempProj and Q11 → LCo1 are added. Edges follow the LC
 citations: PTO → LorCap is removed, and LCII → LCo3 and BI → LCo3 are replaced by LorCap, TempProj and LCIIo1 → LCo3.
 Programme 2.35 was deposited as [Zenodo record 23620172](https://zenodo.org/record/23620172) (concept DOI [10.5281/zenodo.19759956](https://doi.org/10.5281/zenodo.19759956)).
